@@ -13,7 +13,7 @@
 
 <div align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2600&pause=800&color=00A3FF&center=true&vCenter=true&width=980&lines=Passionate+Software+Developer;Spring+Boot+%7C+Flutter+%7C+Docker+%7C+Android;Building+Scalable+Backend+Solutions;REST+APIs+%7C+Microservices+%7C+Cloud;Clean+Code+%26+Innovation+Enthusiast"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2600&pause=800&color=00A3FF&center=true&vCenter=true&width=980&lines=Software+Developer+%7C+CS+Graduate;Spring+Boot+%7C+Flutter+%7C+Docker+%7C+Android;Building+Scalable+Backend+Solutions;REST+APIs+%7C+Microservices+%7C+Cloud;Clean+Code+%26+Innovation+Enthusiast"
     alt="Typing Animation"
   />
 </div>
@@ -40,7 +40,7 @@
 
 <img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="380" alt="about-gif"/>
 
-**Passionate Software Developer** | **Spring Boot & REST APIs** | **Docker & Cloud** | **Project Collaboration**
+**Software Developer** | **Spring Boot & REST APIs** | **Docker & Cloud** | **Project Collaboration**
 
 I love building **scalable backend systems**, designing **clean APIs**, and leveraging **containerization** for fast & reliable deployments.  
 Always open to **learning, collaboration, and contributing** to impactful projects.
@@ -107,12 +107,16 @@ Always open to **learning, collaboration, and contributing** to impactful projec
 
 ## Education
 
-<div align="left">
-  <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="40" alt="edu-icon"/>
-  <img src="https://github.com/user-attachments/assets/bdb857e6-60d4-473f-b86d-286cf9060555" alt="Birzeit University" width="120"/>
-  <br/>
-  <b>Birzeit University</b><br/>
-  <i>Computer Science Student</i>
+<div align="center">
+
+<img src="https://github.com/user-attachments/assets/bdb857e6-60d4-473f-b86d-286cf9060555" alt="Birzeit University" width="130"/>
+
+### 🎓 Birzeit University
+**B.Sc. in Computer Science** — *Graduate*
+
+<img src="https://img.shields.io/badge/Status-Graduated-00A3FF?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Graduated"/>
+<img src="https://img.shields.io/badge/Field-Computer%20Science-FF2D55?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Computer Science"/>
+
 </div>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="divider"/>
