@@ -127,7 +127,7 @@ Always pushing toward **clean architecture**, **modern UI/UX**, and **production
 
 Focused on software engineering, backend development, databases, mobile applications, and AI/ML basics.
 
-<img src="https://img.shields.io/badge/Status-In%20Progress-FF0000?style=for-the-badge&logo=googlescholar&logoColor=white" alt="In Progress"/>
+<img src="https://img.shields.io/badge/Status-Graduated-FF0000?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Graduated"/>
 <img src="https://img.shields.io/badge/Field-Computer%20Science-8B0000?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Computer Science"/>
 
 </div>
