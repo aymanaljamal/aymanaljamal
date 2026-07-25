@@ -1,11 +1,11 @@
 <!-- =========================
      Ayman Al-Jamal | README
-     Theme: All-Red (Crimson Neon)
+     Theme: Legendary All-Red
      ========================= -->
 
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=8b0000,d90429,ff0000,ff4d4d&height=210&section=header&text=Ayman%20Al-Jamal&fontSize=74&fontAlignY=35&animation=twinkling&fontColor=ffffff"
+    src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=3a0000,8b0000,d90429,ff0000,ff4d4d&height=220&section=header&text=Ayman%20Al-Jamal&fontSize=76&fontAlignY=35&animation=twinkling&fontColor=ffffff"
     width="100%"
     alt="header"
   />
@@ -13,7 +13,7 @@
 
 <div align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2600&pause=800&color=FF0000&center=true&vCenter=true&width=980&lines=Flutter+Developer+%F0%9F%93%B1;Android+Developer+%F0%9F%A4%96;Java+%26+Spring+Boot+Backend+Engineer;ERP+%26+LMS+Systems+Developer;Building+Cross-Platform+Mobile+Applications"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2600&pause=800&color=FF0000&center=true&vCenter=true&width=980&lines=Flutter+Developer+%F0%9F%93%B1;Android+Developer+%F0%9F%A4%96;Backend+Engineer+%E2%80%94+Java+%26+Spring+Boot;ERP+%26+LMS+Systems+Developer;Computer+Science+%40+Birzeit+University"
     alt="Typing Animation"
   />
 </div>
@@ -21,24 +21,44 @@
 <br/>
 
 <div align="center">
-  <!-- Red Badges — Flutter first -->
   <img src="https://img.shields.io/badge/Flutter-8B0000?style=for-the-badge&logo=flutter&logoColor=FF4D4D" alt="Flutter"/>
   <img src="https://img.shields.io/badge/Android-8B0000?style=for-the-badge&logo=android&logoColor=FF4D4D" alt="Android"/>
   <img src="https://img.shields.io/badge/Spring%20Boot-8B0000?style=for-the-badge&logo=springboot&logoColor=FF4D4D" alt="Spring Boot"/>
+  <img src="https://img.shields.io/badge/Java-8B0000?style=for-the-badge&logo=openjdk&logoColor=FF4D4D" alt="Java"/>
   <img src="https://img.shields.io/badge/Firebase-8B0000?style=for-the-badge&logo=firebase&logoColor=FF4D4D" alt="Firebase"/>
-  <img src="https://img.shields.io/badge/REST%20APIs-8B0000?style=for-the-badge&logo=fastapi&logoColor=FF4D4D" alt="REST APIs"/>
-  <img src="https://img.shields.io/badge/Docker-8B0000?style=for-the-badge&logo=docker&logoColor=FF4D4D" alt="Docker"/>
+  <img src="https://img.shields.io/badge/AWS-8B0000?style=for-the-badge&logo=amazonaws&logoColor=FF4D4D" alt="AWS"/>
 </div>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="divider"/>
 
 ## About Me
 
-**Flutter & Android Developer** | **ERP & LMS Systems** | **Spring Boot Backend Engineer**
+**Flutter & Android Developer** | **Backend Engineer (Java / Spring Boot)** | **ERP & LMS Systems**
 
-I specialize in building **scalable ERP systems**, **Learning Management Systems (LMS)**, and **high-performance cross-platform mobile applications** using **Flutter** and **Android**. I also design secure, well-structured **backend services** with **Spring Boot** and **REST APIs**.
+Computer Science student at **Birzeit University**, building **cross-platform mobile apps**, **scalable backend services**, and **enterprise ERP/LMS systems**. Backend Engineer Intern at **LogesTechs**, with hands-on experience across Spring Boot, REST APIs, SQL, GitHub, Linux, and AWS fundamentals.
 
-Always open to **learning, collaboration, and contributing** to impactful mobile and enterprise projects.
+Always pushing toward **clean architecture**, **modern UI/UX**, and **production-ready systems**.
+
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="divider"/>
+
+## 💼 Professional Experience
+
+<table width="100%">
+<tr>
+<td width="100%" valign="top">
+
+### 🏢 Backend Engineer Intern — LogesTechs
+**06/2025 – 10/2025 · Ramallah, Palestine**
+
+- Trained as a Backend Engineer with hands-on backend development, DevOps, and database-driven systems experience
+- Built and understood modern backend services with **Spring Boot, Java, PHP, FastAPI, and GraphQL**
+- Developed SQL skills for database analysis, querying, and data relationships
+- Worked with **Linux**, **GitHub** version control, and **AWS** cloud deployment tools
+- Gained exposure to AI concepts, prompt engineering, and AI-powered feature integration
+
+</td>
+</tr>
+</table>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="divider"/>
 
@@ -48,57 +68,51 @@ Always open to **learning, collaboration, and contributing** to impactful mobile
   <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,firebase&theme=dark" alt="mobile-skills"/>
 </p>
 
-- Flutter (cross-platform apps)
+- Flutter (mobile UI development, state management, API integration)
 - Android (Java)
-- Firebase (Auth, Firestore, Storage, Push Notifications)
-- REST API integration
-- State management
-- SQLite (local storage)
-- Responsive & animated UI
+- Firebase (Auth, Firestore, Storage, integration)
+- Google Maps integration
+- Role-based dashboards & analytics UI
 
 <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="divider"/>
 
 ## 🏢 ERP Systems
 
-✔ HR Management
-✔ Attendance Tracking
-✔ Inventory Management
-✔ Finance Modules
-✔ Employee Management
+✔ Warehouse Inventory & Logistics
+✔ Order Processing & Delivery Management
+✔ Stock Tracking
 ✔ Reporting & Dashboards
-
-## 🎓 LMS Development
-
-✔ Courses
-✔ Students & Teachers
-✔ Exams & Assignments
-✔ Attendance
-✔ Grades
-✔ Dashboards
 
 <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="divider"/>
 
 ## ☁️ Backend & DevOps
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,docker,linux,postgres,mysql,git,github&theme=dark" alt="backend-skills"/>
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,git,github,linux,aws&theme=dark" alt="backend-skills"/>
 </p>
 
-- Java (Spring Boot, REST APIs, Microservices)
-- Clean Architecture • SOLID • JWT Security
-- Docker • CI/CD • Linux • Nginx
-- PostgreSQL • MySQL • JPA/Hibernate
+- **Java** — OOP, backend development, REST API integration
+- **Spring Boot** — Controllers, Services, Repositories, JPA/Hibernate
+- **SQL** — Queries, joins, database analysis, filtering, reporting
+- **PostgreSQL / MySQL** — Database design, CRUD, backend integration
+- **JPA/Hibernate** — Entities, repositories, relationships, persistence
+- **REST API Development** — API design, endpoints, Postman testing
+- **GitHub** — Version control, branches, commits, collaboration
+- **AWS basics** — Cloud deployment fundamentals
 
 <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="divider"/>
 
-## 🚀 Featured Projects
+## 🚀 Projects
 
-| Project | Stack |
-|---|---|
-| 📱 **Student Bag** | Flutter, Spring Boot, Firebase, REST API |
-| 🏢 **ERP System** | Spring Boot, Flutter |
-| 🎓 **LMS** | Spring Boot, Flutter |
-| 🛒 **E-Commerce App** | Android, Java |
+| Project | Description | Stack |
+|---|---|---|
+| 📱 [**Student Bag App**](https://github.com/aymanaljamal/student-bag-flutter) | University companion app — schedules, tasks, notes, resources, notifications, analytics, role-based dashboards | Flutter, Spring Boot, Firebase, PostgreSQL |
+| ⚙️ [**Student Bag Backend**](https://github.com/aymanaljamal/student-bag-backend) | Backend API for the university companion system — auth, notifications, events, resources, analytics | Spring Boot, REST APIs, PostgreSQL, JPA/Hibernate |
+| 🚗 [**Elite Car Rental System**](https://github.com/aymanaljamal/EliteCar-Rental-System) | Car rental system with JWT security, role-based access, booking management, Google Maps | Android, Spring Boot, MySQL, Firebase |
+| 🏭 [**Warehouse Inventory & Logistics ERP**](https://github.com/aymanaljamal/ERB-Warehouse-Product-System) | ERP backend for warehouse inventory, product logistics, order processing, delivery & stock tracking | Spring Boot, REST APIs, JPA/Hibernate, MySQL |
+| 📰 [**News Headline Classifier**](https://github.com/aymanaljamal/news-headline-classifier) | ML GUI app classifying news headlines with model comparison & evaluation metrics | TF-IDF, Decision Tree, Logistic Regression |
+| 🧬 [**Genetic Password Cracker**](https://github.com/aymanaljamal/genetic-password-cracker) | Educational genetic algorithm simulation with convergence visualization | Python, Tkinter |
+| 🏠 [**Flat Rental Management System**](https://github.com/aymanaljamal/comp334-flat-rent-system) | Web app for flat search, rentals, appointments, messages, role-based dashboards | PHP, HTML, CSS, MySQL |
 
 <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="divider"/>
 
@@ -109,14 +123,22 @@ Always open to **learning, collaboration, and contributing** to impactful mobile
 <img src="https://github.com/user-attachments/assets/bdb857e6-60d4-473f-b86d-286cf9060555" alt="Birzeit University" width="130"/>
 
 ### 🎓 Birzeit University
-**B.Sc. in Computer Science** — *Graduate*
+**B.Sc. in Computer Science** — *07/2022 – 07/2026*
 
-<img src="https://img.shields.io/badge/Status-Graduated-FF0000?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Graduated"/>
+Focused on software engineering, backend development, databases, mobile applications, and AI/ML basics.
+
+<img src="https://img.shields.io/badge/Status-In%20Progress-FF0000?style=for-the-badge&logo=googlescholar&logoColor=white" alt="In Progress"/>
 <img src="https://img.shields.io/badge/Field-Computer%20Science-8B0000?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Computer Science"/>
 
 </div>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="divider"/>
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=aymanaljamal&theme=matrix&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="trophies"/>
+</div>
 
 ## GitHub Stats
 
@@ -198,7 +220,7 @@ Always open to **learning, collaboration, and contributing** to impactful mobile
 
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=8b0000,d90429,ff0000,ff4d4d&height=120&section=footer&animation=twinkling"
+    src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=3a0000,8b0000,d90429,ff0000,ff4d4d&height=120&section=footer&animation=twinkling"
     width="100%"
     alt="footer"
   />
