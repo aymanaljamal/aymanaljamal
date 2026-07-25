@@ -137,14 +137,14 @@ Focused on software engineering, backend development, databases, mobile applicat
 ## 🏆 GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=aymanaljamal&theme=matrix&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="trophies"/>
+  <img src="https://github-trophies.vercel.app/?username=aymanaljamal&theme=matrix&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="trophies"/>
 </div>
 
 ## GitHub Stats
 
 <div align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=aymanaljamal&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF0000&icon_color=D90429&text_color=FFFFFF"
+    src="https://github-stats-extended.vercel.app/api?username=aymanaljamal&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF0000&icon_color=D90429&text_color=FFFFFF"
     alt="GitHub Stats"
     width="48%"
   />
@@ -157,7 +157,7 @@ Focused on software engineering, backend development, databases, mobile applicat
 
 <div align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=aymanaljamal&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF0000&text_color=FFFFFF"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=aymanaljamal&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF0000&text_color=FFFFFF"
     alt="Top Languages"
     width="48%"
   />
