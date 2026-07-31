@@ -21,6 +21,14 @@
 <br/>
 
 <div align="center">
+  <a href="https://github.com/aymanaljamal/GitHub-Profile/blob/main/Ayman_Jamal_Backend_Engineer_CV.pdf.pdf" target="_blank">
+    <img src="https://img.shields.io/badge/📄%20View%20My%20Resume%2FCV-FF0000?style=for-the-badge&logoColor=white" alt="Resume/CV"/>
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
   <img src="https://img.shields.io/badge/Flutter-8B0000?style=for-the-badge&logo=flutter&logoColor=FF4D4D" alt="Flutter"/>
   <img src="https://img.shields.io/badge/Android-8B0000?style=for-the-badge&logo=android&logoColor=FF4D4D" alt="Android"/>
   <img src="https://img.shields.io/badge/Spring%20Boot-8B0000?style=for-the-badge&logo=springboot&logoColor=FF4D4D" alt="Spring Boot"/>
@@ -97,7 +105,8 @@ Always pushing toward **clean architecture**, **modern UI/UX**, and **production
 - **PostgreSQL / MySQL** — Database design, CRUD, backend integration
 - **JPA/Hibernate** — Entities, repositories, relationships, persistence
 - **REST API Development** — API design, endpoints, Postman testing
-- **GitHub** — Version control, branches, commits, collaboration
+- **GitHub / GitLab** — Version control, branches, commits, collaboration
+- **Jira** — Agile task tracking & sprint management
 - **AWS basics** — Cloud deployment fundamentals
 
 <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="divider"/>
@@ -185,11 +194,17 @@ Focused on software engineering, backend development, databases, mobile applicat
   <a href="https://github.com/aymanaljamal" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-8B0000?style=for-the-badge&logo=github&logoColor=FF4D4D" alt="GitHub"/>
   </a>
+  <a href="https://gitlab.com/ayman.aljamal2017" target="_blank">
+    <img src="https://img.shields.io/badge/GitLab-8B0000?style=for-the-badge&logo=gitlab&logoColor=FF4D4D" alt="GitLab"/>
+  </a>
   <a href="https://www.linkedin.com/in/ayman-jamal-0a8416332" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-8B0000?style=for-the-badge&logo=linkedin&logoColor=FF4D4D" alt="LinkedIn"/>
   </a>
   <a href="https://hub.docker.com/u/aymandocker219" target="_blank">
     <img src="https://img.shields.io/badge/Docker%20Hub-8B0000?style=for-the-badge&logo=docker&logoColor=FF4D4D" alt="Docker Hub"/>
+  </a>
+  <a href="https://home.atlassian.com/o/f54f088e-1c63-4243-a821-a5b9cc012af7/people/712020:aa8ee628-d2c4-4cb8-a8b1-c3611955b49c?cloudId=2234a9f3-e0db-47da-8cd8-acc4e0ada903" target="_blank">
+    <img src="https://img.shields.io/badge/Jira-8B0000?style=for-the-badge&logo=jira&logoColor=FF4D4D" alt="Jira"/>
   </a>
 </p>
 
