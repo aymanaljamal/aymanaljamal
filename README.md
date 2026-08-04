@@ -1,7 +1,4 @@
-<!-- =========================
-     Ayman Al-Jamal | README
-     Theme: Legendary All-Red
-     ========================= -->
+# Ayman Al-Jamal | GitHub Profile
 
 <div align="center">
   <img
@@ -13,7 +10,7 @@
 
 <div align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2600&pause=800&color=FF0000&center=true&vCenter=true&width=980&lines=Flutter+Developer+%F0%9F%93%B1;Android+Developer+%F0%9F%A4%96;Backend+Engineer+%E2%80%94+Java+%26+Spring+Boot;ERP+%26+LMS+Systems+Developer;Computer+Science+%40+Birzeit+University"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2600&pause=800&color=FF0000&center=true&vCenter=true&width=980&lines=Backend+Engineer+%E2%80%94+Java+%26+Spring+Boot;Flutter+Developer+%F0%9F%93%B1;Android+Developer+%F0%9F%A4%96;ERP+%26+LMS+Systems+Developer;Computer+Science+%40+Birzeit+University"
     alt="Typing Animation"
   />
 </div>
@@ -21,6 +18,9 @@
 <br/>
 
 <div align="center">
+  <a href="https://aymanaljamal.github.io/GitHub-Profile/" target="_blank">
+    <img src="https://img.shields.io/badge/🌐%20Visit%20My%20Portfolio-FF0000?style=for-the-badge&logoColor=white" alt="Portfolio"/>
+  </a>
   <a href="https://github.com/aymanaljamal/GitHub-Profile/blob/main/Ayman_Jamal_Backend_Engineer_CV.pdf.pdf" target="_blank">
     <img src="https://img.shields.io/badge/📄%20View%20My%20Resume%2FCV-FF0000?style=for-the-badge&logoColor=white" alt="Resume/CV"/>
   </a>
@@ -29,23 +29,29 @@
 <br/>
 
 <div align="center">
+  <img src="https://img.shields.io/badge/Java-8B0000?style=for-the-badge&logo=openjdk&logoColor=FF4D4D" alt="Java"/>
+  <img src="https://img.shields.io/badge/Spring%20Boot-8B0000?style=for-the-badge&logo=springboot&logoColor=FF4D4D" alt="Spring Boot"/>
   <img src="https://img.shields.io/badge/Flutter-8B0000?style=for-the-badge&logo=flutter&logoColor=FF4D4D" alt="Flutter"/>
   <img src="https://img.shields.io/badge/Android-8B0000?style=for-the-badge&logo=android&logoColor=FF4D4D" alt="Android"/>
-  <img src="https://img.shields.io/badge/Spring%20Boot-8B0000?style=for-the-badge&logo=springboot&logoColor=FF4D4D" alt="Spring Boot"/>
-  <img src="https://img.shields.io/badge/Java-8B0000?style=for-the-badge&logo=openjdk&logoColor=FF4D4D" alt="Java"/>
   <img src="https://img.shields.io/badge/Firebase-8B0000?style=for-the-badge&logo=firebase&logoColor=FF4D4D" alt="Firebase"/>
   <img src="https://img.shields.io/badge/AWS-8B0000?style=for-the-badge&logo=amazonaws&logoColor=FF4D4D" alt="AWS"/>
+  <img src="https://img.shields.io/badge/Docker-8B0000?style=for-the-badge&logo=docker&logoColor=FF4D4D" alt="Docker"/>
+  <img src="https://img.shields.io/badge/GraphQL-8B0000?style=for-the-badge&logo=graphql&logoColor=FF4D4D" alt="GraphQL"/>
 </div>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="divider"/>
 
 ## About Me
 
-**Flutter & Android Developer** | **Backend Engineer (Java / Spring Boot)** | **ERP & LMS Systems**
+**Backend Engineer — Java & Spring Boot** | **Flutter & Android Developer** | **ERP & LMS Systems**
 
-Computer Science student at **Birzeit University**, building **cross-platform mobile apps**, **scalable backend services**, and **enterprise ERP/LMS systems**. Backend Engineer Intern at **LogesTechs**, with hands-on experience across Spring Boot, REST APIs, SQL, GitHub, Linux, and AWS fundamentals.
+Computer Science graduate from **Birzeit University** (2022–2026), focused on software engineering, backend development, databases, mobile applications, and AI/ML fundamentals. I build reliable REST APIs and services with Java & Spring Boot, and cross-platform mobile apps with Flutter.
 
-Always pushing toward **clean architecture**, **modern UI/UX**, and **production-ready systems**.
+My work sits at the intersection of backend engineering and mobile development — designing the API and data layer a product runs on, then building the Flutter or Android client that people actually use.
+
+During my internship at **LogesTechs**, I worked hands-on with Spring Boot, SQL-driven systems, Linux environments, AWS deployment fundamentals, and got early exposure to prompt engineering and AI-assisted features.
+
+I care about **clean architecture**, **dependable APIs**, and interfaces that don't get in the way — and I enjoy the problem-solving side of engineering as much as the building itself.
 
 <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="divider"/>
 
@@ -96,7 +102,7 @@ Always pushing toward **clean architecture**, **modern UI/UX**, and **production
 ## ☁️ Backend & DevOps
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,git,github,linux,aws&theme=dark" alt="backend-skills"/>
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,git,github,linux,aws,docker&theme=dark" alt="backend-skills"/>
 </p>
 
 - **Java** — OOP, backend development, REST API integration
@@ -105,8 +111,10 @@ Always pushing toward **clean architecture**, **modern UI/UX**, and **production
 - **PostgreSQL / MySQL** — Database design, CRUD, backend integration
 - **JPA/Hibernate** — Entities, repositories, relationships, persistence
 - **REST API Development** — API design, endpoints, Postman testing
+- **GraphQL** — API development and integration
 - **GitHub / GitLab** — Version control, branches, commits, collaboration
 - **Jira** — Agile task tracking & sprint management
+- **Docker** — Containerization, Docker Compose
 - **AWS basics** — Cloud deployment fundamentals
 
 <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="divider"/>
@@ -182,6 +190,9 @@ Focused on software engineering, backend development, databases, mobile applicat
 ## Let's Connect!
 
 <p align="left">
+  <a href="https://aymanaljamal.github.io/GitHub-Profile/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-8B0000?style=for-the-badge&logo=githubpages&logoColor=FF4D4D" alt="Portfolio"/>
+  </a>
   <a href="https://www.facebook.com/share/1GarkogthV/" target="_blank">
     <img src="https://img.shields.io/badge/Facebook-8B0000?style=for-the-badge&logo=facebook&logoColor=FF4D4D" alt="Facebook"/>
   </a>
