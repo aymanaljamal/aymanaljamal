@@ -123,6 +123,7 @@ I care about **clean architecture**, **dependable APIs**, and interfaces that do
 
 | Project | Description | Stack |
 |---|---|---|
+| 🎓 [**DevPath Academy**](https://github.com/aymanaljamal/DevPath-Academy) | Interactive bilingual, offline-ready software development academy with structured learning paths, progress tracking, notes, bookmarks, quizzes, certificates, and course-aware themes | JavaScript, HTML, CSS, PWA, Local Storage |
 | 📱 [**Student Bag App**](https://github.com/aymanaljamal/student-bag-flutter) | University companion app — schedules, tasks, notes, resources, notifications, analytics, role-based dashboards | Flutter, Spring Boot, Firebase, PostgreSQL |
 | ⚙️ [**Student Bag Backend**](https://github.com/aymanaljamal/student-bag-backend) | Backend API for the university companion system — auth, notifications, events, resources, analytics | Spring Boot, REST APIs, PostgreSQL, JPA/Hibernate |
 | 🚗 [**Elite Car Rental System**](https://github.com/aymanaljamal/EliteCar-Rental-System) | Car rental system with JWT security, role-based access, booking management, Google Maps | Android, Spring Boot, MySQL, Firebase |
