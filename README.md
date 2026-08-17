@@ -21,7 +21,7 @@
   <a href="https://aymanaljamal.github.io/GitHub-Profile/" target="_blank">
     <img src="https://img.shields.io/badge/🌐%20Visit%20My%20Portfolio-FF0000?style=for-the-badge&logoColor=white" alt="Portfolio"/>
   </a>
-  <a href="https://github.com/aymanaljamal/GitHub-Profile/blob/main/Ayman_Jamal_Backend_Engineer_CV.pdf.pdf" target="_blank">
+  <a href="https://github.com/aymanaljamal/GitHub-Profile/blob/main/Ayman_Jamal_Backend_Engineer_CV_1.pdf" target="_blank">
     <img src="https://img.shields.io/badge/📄%20View%20My%20Resume%2FCV-FF0000?style=for-the-badge&logoColor=white" alt="Resume/CV"/>
   </a>
 </div>
