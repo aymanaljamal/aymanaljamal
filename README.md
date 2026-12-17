@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0B1F3A,123B66,1D4ED8,2563EB,38BDF8&height=220&section=header&text=Ayman%20Al-Jamal&fontSize=76&fontAlignY=35&animation=twinkling&fontColor=ffffff" width="100%" alt="Ayman Al-Jamal" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:040B1A,35:0B2559,70:1D4ED8,100:38BDF8&height=210&section=header&text=Ayman%20Al-Jamal&fontSize=66&fontAlignY=38&fontFamily=Segoe%20UI&animation=twinkling&fontColor=F8FAFC" width="100%" alt="Ayman Al-Jamal" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2600&pause=800&color=2563EB&center=true&vCenter=true&width=800&lines=Backend+Engineer+%E2%80%94+Java+%26+Spring+Boot;Flutter+%26+Android+Developer;ERP+%26+LMS+Systems+Developer;AI+%26+Legal+Technology;Computer+Science+Graduate+%40+Birzeit" alt="Backend Engineer, Flutter and Android Developer" />
+<img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=23&letterSpacing=0.5px&duration=2600&pause=800&color=3B82F6&center=true&vCenter=true&width=800&lines=Backend+Engineer+%E2%80%94+Java+%26+Spring+Boot;Flutter+%26+Android+Developer;ERP+%26+LMS+Systems+Developer;AI+%26+Legal+Technology;Computer+Science+Graduate+%40+Birzeit" alt="Backend Engineer, Flutter and Android Developer" />
 
-[![Portfolio](https://img.shields.io/badge/Visit%20My%20Portfolio-2563EB?style=for-the-badge&logo=githubpages&logoColor=white)](https://aymanaljamal.github.io/GitHub-Profile/)
-[![Resume](https://img.shields.io/badge/View%20My%20Resume-2563EB?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/aymanaljamal/GitHub-Profile/blob/main/Ayman_Jamal_Backend_Engineer_CV_1.pdf)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-123B66?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayman-jamal-0a8416332)
-[![Email](https://img.shields.io/badge/Email-123B66?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayman.aljamal2017@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Visit%20My%20Portfolio-0EA5E9?style=for-the-badge&logo=githubpages&logoColor=white)](https://aymanaljamal.github.io/GitHub-Profile/)
+[![Resume](https://img.shields.io/badge/View%20My%20Resume-0284C7?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/aymanaljamal/GitHub-Profile/blob/main/Ayman_Jamal_Backend_Engineer_CV_1.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayman-jamal-0a8416332)
+[![Email](https://img.shields.io/badge/Email-1D4ED8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayman.aljamal2017@gmail.com)
 
 </div>
 
@@ -15,7 +15,7 @@
 
 ## About Me
 
-**Backend Engineer (Java & Spring Boot) · Flutter & Android Developer · ERP & LMS Systems**
+> **Backend Engineer (Java & Spring Boot) · Flutter & Android Developer · ERP & LMS Systems**
 
 Computer Science graduate from **Birzeit University** (2022–2026). I design the API and data layer a product runs on, then build the Flutter or Android client that people use.
 
@@ -37,8 +37,8 @@ A 10-month, 600-hour multidisciplinary incubator where law, IT, and media gradua
 - Privacy and integrity: PII anonymization and cryptographic hashing
 - Digital evidence, OSINT, and dark-pattern analysis
 
-[![Lex-Tech](https://img.shields.io/badge/lextech.ps-123B66?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lextech.ps/)
-[![Birzeit Lex-Tech](https://img.shields.io/badge/Birzeit%20Lex--Tech-123B66?style=for-the-badge&logo=googlescholar&logoColor=white)](https://www.birzeit.edu/ar/lex-tech)
+[![Lex-Tech](https://img.shields.io/badge/lextech.ps-0B254D?style=for-the-badge&logo=googlechrome&logoColor=38BDF8)](https://lextech.ps/)
+[![Birzeit Lex-Tech](https://img.shields.io/badge/Birzeit%20Lex--Tech-0B254D?style=for-the-badge&logo=googlescholar&logoColor=38BDF8)](https://www.birzeit.edu/ar/lex-tech)
 
 ---
 
@@ -67,11 +67,11 @@ A 10-month, 600-hour multidisciplinary incubator where law, IT, and media gradua
 
 **Data & AI**<br/>
 <img src="https://skillicons.dev/icons?i=py,sklearn,tensorflow&theme=dark" alt="Python, Scikit-learn, TensorFlow" /><br/>
-<img src="https://img.shields.io/badge/Pandas-123B66?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-<img src="https://img.shields.io/badge/NumPy-123B66?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-<img src="https://img.shields.io/badge/Matplotlib-123B66?style=for-the-badge" alt="Matplotlib" />
-<img src="https://img.shields.io/badge/Seaborn-123B66?style=for-the-badge" alt="Seaborn" />
-<img src="https://img.shields.io/badge/Jupyter-123B66?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+<img src="https://img.shields.io/badge/Pandas-0B254D?style=for-the-badge&logo=pandas&logoColor=38BDF8" alt="Pandas" />
+<img src="https://img.shields.io/badge/NumPy-0B254D?style=for-the-badge&logo=numpy&logoColor=38BDF8" alt="NumPy" />
+<img src="https://img.shields.io/badge/Matplotlib-0B254D?style=for-the-badge" alt="Matplotlib" />
+<img src="https://img.shields.io/badge/Seaborn-0B254D?style=for-the-badge" alt="Seaborn" />
+<img src="https://img.shields.io/badge/Jupyter-0B254D?style=for-the-badge&logo=jupyter&logoColor=38BDF8" alt="Jupyter" />
 
 ---
 
@@ -110,13 +110,13 @@ A 10-month, 600-hour multidisciplinary incubator where law, IT, and media gradua
 
 <div align="center">
 
-<img src="https://github-trophies.vercel.app/?username=aymanaljamal&theme=discord&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="GitHub trophies" />
+<img src="https://github-trophies.vercel.app/?username=aymanaljamal&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="GitHub trophies" />
 
-<img width="48%" src="https://github-stats-extended.vercel.app/api?username=aymanaljamal&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2563EB&icon_color=1D4ED8&text_color=FFFFFF" alt="GitHub stats" />
-<img width="48%" src="https://streak-stats.demolab.com/?user=aymanaljamal&hide_border=true&background=0D1117&stroke=2563EB&ring=1D4ED8&fire=1D4ED8&currStreakLabel=2563EB&sideNums=FFFFFF&currStreakNum=FFFFFF&sideLabels=FFFFFF&dates=9AA4B2" alt="GitHub streak" />
+<img width="48%" src="https://github-stats-extended.vercel.app/api?username=aymanaljamal&show_icons=true&bg_color=135,060F24,0B1C3D,0F2957&border_color=1E40AF&border_radius=12&title_color=38BDF8&icon_color=60A5FA&text_color=E2E8F0" alt="GitHub stats" />
+<img width="48%" src="https://streak-stats.demolab.com/?user=aymanaljamal&background=135,060F24,0B1C3D,0F2957&border=1E40AF&border_radius=12&stroke=1E3A8A&ring=38BDF8&fire=60A5FA&currStreakLabel=38BDF8&sideNums=F0F9FF&currStreakNum=F0F9FF&sideLabels=BAE6FD&dates=93C5FD" alt="GitHub streak" />
 
-<img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=aymanaljamal&layout=compact&hide_border=true&bg_color=0D1117&title_color=2563EB&text_color=FFFFFF" alt="Top languages" />
-<img width="48%" src="https://github-readme-activity-graph.vercel.app/graph?username=aymanaljamal&custom_title=Contribution%20Graph&bg_color=0D1117&color=2563EB&line=1D4ED8&point=FFFFFF&title_color=2563EB&area=true&hide_border=true" alt="Contribution graph" />
+<img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=aymanaljamal&layout=compact&bg_color=135,060F24,0B1C3D,0F2957&border_color=1E40AF&border_radius=12&title_color=38BDF8&text_color=E2E8F0" alt="Top languages" />
+<img width="48%" src="https://github-readme-activity-graph.vercel.app/graph?username=aymanaljamal&custom_title=Contribution%20Graph&bg_color=081530&color=93C5FD&line=38BDF8&point=F0F9FF&area_color=1D4ED8&title_color=38BDF8&border_color=1E40AF&radius=12&area=true" alt="Contribution graph" />
 
 <img width="100%" src="https://raw.githubusercontent.com/aymanaljamal/aymanaljamal/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
 
@@ -128,26 +128,26 @@ A 10-month, 600-hour multidisciplinary incubator where law, IT, and media gradua
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-123B66?style=for-the-badge&logo=githubpages&logoColor=white)](https://aymanaljamal.github.io/GitHub-Profile/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-123B66?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayman-jamal-0a8416332)
-[![GitHub](https://img.shields.io/badge/GitHub-123B66?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aymanaljamal)
-[![GitLab](https://img.shields.io/badge/GitLab-123B66?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/ayman.aljamal2017)
-[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-123B66?style=for-the-badge&logo=docker&logoColor=white)](https://hub.docker.com/u/aymandocker219)
-[![Jira](https://img.shields.io/badge/Jira-123B66?style=for-the-badge&logo=jira&logoColor=white)](https://home.atlassian.com/o/f54f088e-1c63-4243-a821-a5b9cc012af7/people/712020:aa8ee628-d2c4-4cb8-a8b1-c3611955b49c?cloudId=2234a9f3-e0db-47da-8cd8-acc4e0ada903)
-[![Facebook](https://img.shields.io/badge/Facebook-123B66?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1GarkogthV/)
-[![Instagram](https://img.shields.io/badge/Instagram-123B66?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/abu_aljamalll)
-[![Threads](https://img.shields.io/badge/Threads-123B66?style=for-the-badge&logo=threads&logoColor=white)](https://www.threads.net/@abu_aljamalll)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0B254D?style=for-the-badge&logo=githubpages&logoColor=38BDF8)](https://aymanaljamal.github.io/GitHub-Profile/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B254D?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/ayman-jamal-0a8416332)
+[![GitHub](https://img.shields.io/badge/GitHub-0B254D?style=for-the-badge&logo=github&logoColor=38BDF8)](https://github.com/aymanaljamal)
+[![GitLab](https://img.shields.io/badge/GitLab-0B254D?style=for-the-badge&logo=gitlab&logoColor=38BDF8)](https://gitlab.com/ayman.aljamal2017)
+[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-0B254D?style=for-the-badge&logo=docker&logoColor=38BDF8)](https://hub.docker.com/u/aymandocker219)
+[![Jira](https://img.shields.io/badge/Jira-0B254D?style=for-the-badge&logo=jira&logoColor=38BDF8)](https://home.atlassian.com/o/f54f088e-1c63-4243-a821-a5b9cc012af7/people/712020:aa8ee628-d2c4-4cb8-a8b1-c3611955b49c?cloudId=2234a9f3-e0db-47da-8cd8-acc4e0ada903)
+[![Facebook](https://img.shields.io/badge/Facebook-0B254D?style=for-the-badge&logo=facebook&logoColor=38BDF8)](https://www.facebook.com/share/1GarkogthV/)
+[![Instagram](https://img.shields.io/badge/Instagram-0B254D?style=for-the-badge&logo=instagram&logoColor=38BDF8)](https://www.instagram.com/abu_aljamalll)
+[![Threads](https://img.shields.io/badge/Threads-0B254D?style=for-the-badge&logo=threads&logoColor=38BDF8)](https://www.threads.net/@abu_aljamalll)
 
-<img src="https://komarev.com/ghpvc/?username=aymanaljamal&color=2563EB&style=for-the-badge&label=Profile+Views" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/aymanaljamal?label=Followers&style=for-the-badge&color=1D4ED8&logo=github" alt="Followers" />
-<img src="https://img.shields.io/github/stars/aymanaljamal?label=Total%20Stars&style=for-the-badge&color=2563EB&logo=github" alt="Total stars" />
+<img src="https://komarev.com/ghpvc/?username=aymanaljamal&color=0284C7&style=for-the-badge&label=Profile+Views" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/aymanaljamal?label=Followers&style=for-the-badge&color=2563EB&labelColor=091936&logo=github&logoColor=38BDF8" alt="Followers" />
+<img src="https://img.shields.io/github/stars/aymanaljamal?label=Total%20Stars&style=for-the-badge&color=0EA5E9&labelColor=091936&logo=github&logoColor=38BDF8" alt="Total stars" />
 
 <br/><br/>
 
-**"Innovation isn't just about ideas — it's about making them happen."**
+***"Innovation isn't just about ideas — it's about making them happen."***
 
 <sub>© 2026 Ayman Al-Jamal</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0B1F3A,123B66,1D4ED8,2563EB,38BDF8&height=120&section=footer&animation=twinkling" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:040B1A,35:0B2559,70:1D4ED8,100:38BDF8&height=120&section=footer&animation=twinkling" width="100%" alt="footer" />
 
 </div>
